@@ -11,7 +11,7 @@ services:
   # HashiCorp Vault - Dev Server
   # ==========================================================================
   vault-server:
-    image: hashicorp/vault:1.15
+    image: hashicorp/vault:1.21@sha256:4e33b126a59c0c333b76fb4e894722462659a6bec7c48c9ee8cea56fccfd2569
     container_name: test-vault-server
     environment:
       - VAULT_DEV_ROOT_TOKEN_ID=test-root-token
